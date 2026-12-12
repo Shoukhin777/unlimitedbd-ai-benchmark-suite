@@ -1,0 +1,6 @@
+{
+  "workload": "text-index",
+  "iterations": 100,
+  "repeats": 3,
+  "warmup": 1
+}
